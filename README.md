@@ -259,7 +259,6 @@ workflow specification, which you can find in the [workflow](workflow)
 directory.
 
 ```yaml
-version: 0.8.0
 inputs:
   parameters:
     input: workflow/input.yaml
